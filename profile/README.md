@@ -21,6 +21,7 @@ On a phone, select **Edit source** to edit HTML/CSS.
 
 | Stack | Guides and runnable starters | Source |
 | --- | --- | --- |
+| Command line | [Render the Northstar invoice](https://docs.fullbleed.dev/cli/commands/#render-the-northstar-invoice) | [Engine and Python CLI](https://github.com/fullbleed-engine/fullbleed-official) |
 | Python | [Quickstart](https://docs.fullbleed.dev/getting-started/quickstart/) · [FastAPI, Flask, and Django](https://docs.fullbleed.dev/guides/web-frameworks/) | [Engine and Python package](https://github.com/fullbleed-engine/fullbleed-official) |
 | Rust | [Rust quickstart](https://docs.fullbleed.dev/getting-started/rust/) | [Rust engine](https://github.com/fullbleed-engine/fullbleed-official) |
 | Node.js | [Quickstart](https://docs.fullbleed.dev/getting-started/node/) · [Next.js](https://docs.fullbleed.dev/guides/nextjs-pdf/) | [JavaScript package](https://github.com/fullbleed-engine/fullbleed-node) |
@@ -51,6 +52,10 @@ These are pages from generated PDFs. Select a preview to open the document.
 [Explore the templates and PDFs](https://docs.fullbleed.dev/examples/), or
 [edit a React app with automatic previews](https://docs.fullbleed.dev/guides/react-pdf/).
 
+The Rust quickstart was included in
+[This Week in Rust #672](https://this-week-in-rust.org/blog/2026/10/07/this-week-in-rust-672/#projecttooling-updates)
+on 7 October 2026.
+
 ## Help improve Fullbleed
 
 For setup, styling, or integration questions,
@@ -61,3 +66,7 @@ Include your language or framework and a small fictional example.
 with a small HTML/CSS reproduction, improve a guide, or contribute an example.
 The [contributing guide](https://github.com/fullbleed-engine/fullbleed-official/blob/master/CONTRIBUTING.md)
 explains how to get started.
+
+To help fund maintenance, release testing and documentation,
+[support Fullbleed](https://docs.fullbleed.dev/support/) with a monthly sponsorship
+or a one-time contribution.
