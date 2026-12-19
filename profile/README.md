@@ -1,21 +1,35 @@
 # Fullbleed
 
-**HTML/CSS to PDF for Python, Rust, Node.js, C#, and browsers.**
+Generate PDFs from HTML and CSS in **Python, Rust, Node.js, C# or the browser**.
+[Fullbleed](https://github.com/fullbleed-engine/fullbleed-official) is an MIT-licensed
+Rust engine for print documents. It lays out the page and embeds your fonts.
 
-Fullbleed is an MIT-licensed Rust print engine for invoices, reports, statements,
-letters, and other structured documents. Write HTML/CSS templates, supply your
-fonts and assets, and generate PDFs in your application.
+**[Make an invoice](https://docs.fullbleed.dev/invoice-generator/)** ·
+**[Design a thermal receipt](https://docs.fullbleed.dev/receipt-generator/)** ·
+**[Turn Markdown into a PDF](https://fullbleed-engine.github.io/fullbleed-node/)**
 
-**[Try an invoice in your browser](https://docs.fullbleed.dev/assets/browser-demo/index.html)**
-· [Documentation](https://docs.fullbleed.dev/)
-· [Designed examples](https://docs.fullbleed.dev/examples/)
+Each editor runs in your browser without an account. Start with the sample, change
+a line and download the PDF. The invoice editor also exports a Python or Node.js
+project. The receipt editor exports a Python project and a 384- or 576-dot PNG.
 
-Change the customer name, invoice reference, or ink color, then select
-**Generate PDF**. This trial runs locally without an account or installation.
+<a href="https://docs.fullbleed.dev/assets/showcase/invoice.pdf"><img src="https://docs.fullbleed.dev/assets/showcase/invoice-1.png" width="48%" alt="Northstar Studio invoice with expressive typography, an itemized table, and a forest-green total panel."></a>
+<a href="https://docs.fullbleed.dev/assets/showcase/report.pdf"><img src="https://docs.fullbleed.dev/assets/showcase/report-1.png" width="48%" alt="Common Ground community report with large typography and an illustrated landscape."></a>
 
-To keep your edits as a runnable project, open the [PDF playground](https://docs.fullbleed.dev/playground/).
-Under **Files and projects**, choose Python or Node.js, then **Download project**.
-On a phone, select **Edit source** to edit HTML/CSS.
+[Edit HTML and CSS in the playground](https://docs.fullbleed.dev/playground/) ·
+[Add a PDF button to a page](https://docs.fullbleed.dev/guides/browser-pdf/#add-a-pdf-download-button-to-an-html-page) ·
+[Browse the docs](https://docs.fullbleed.dev/)
+
+## Make an invoice from the terminal
+
+With Node.js 22 or newer, run this in an empty directory.
+
+```sh
+npx fullbleed@0.12.1 demo
+```
+
+Open `fullbleed-demo/invoice.pdf`. The [Node.js quickstart](https://docs.fullbleed.dev/getting-started/node/#try-the-invoice)
+shows how to edit the HTML and CSS beside it and render again.
+For Python, [choose HTML or components to build an invoice](https://docs.fullbleed.dev/getting-started/quickstart/).
 
 ## Start with your stack
 
@@ -35,12 +49,7 @@ Component authoring guides cover [Python](https://docs.fullbleed.dev/guides/pyth
 Fullbleed lays out static print documents using its own HTML/CSS engine. Check
 the guide for your stack for supported features and deployment requirements.
 
-## See what it makes
-
-These are pages from generated PDFs. Select a preview to open the document.
-
-<a href="https://docs.fullbleed.dev/assets/showcase/invoice.pdf"><img src="https://docs.fullbleed.dev/assets/showcase/invoice-1.png" width="48%" alt="Northstar Studio invoice with expressive typography, an itemized table, and a forest-green total panel."></a>
-<a href="https://docs.fullbleed.dev/assets/showcase/report.pdf"><img src="https://docs.fullbleed.dev/assets/showcase/report-1.png" width="48%" alt="Common Ground community report with large typography and an illustrated landscape."></a>
+## More examples
 
 <a href="https://docs.fullbleed.dev/assets/matplotlib-report/report.pdf"><img src="https://docs.fullbleed.dev/assets/matplotlib-report/report-1.png" width="48%" alt="Fieldnote logistics report with a large navy headline, three summary metrics, a teal Matplotlib line chart, and a lime annotation panel."></a>
 <a href="https://docs.fullbleed.dev/assets/arabic-invoice/invoice.pdf"><img src="https://docs.fullbleed.dev/assets/arabic-invoice/invoice.png" width="48%" alt="Nawa Studio invoice with Arabic and English text, a dark green title panel, coral accents, and an itemized service table."></a>
