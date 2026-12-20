@@ -24,7 +24,7 @@ project. The receipt editor exports a Python project and a 384- or 576-dot PNG.
 With Node.js 22 or newer, run this in an empty directory.
 
 ```sh
-npx fullbleed@0.12.1 demo
+npx fullbleed@0.14.0 demo
 ```
 
 Open `fullbleed-demo/invoice.pdf`. The [Node.js quickstart](https://docs.fullbleed.dev/getting-started/node/#try-the-invoice)
@@ -39,7 +39,8 @@ For Python, [choose HTML or components to build an invoice](https://docs.fullble
 | Python | [Quickstart](https://docs.fullbleed.dev/getting-started/quickstart/) · [FastAPI, Flask, and Django](https://docs.fullbleed.dev/guides/web-frameworks/) | [Engine and Python package](https://github.com/fullbleed-engine/fullbleed-official) |
 | Rust | [Rust quickstart](https://docs.fullbleed.dev/getting-started/rust/) | [Rust engine](https://github.com/fullbleed-engine/fullbleed-official) |
 | Node.js | [Quickstart](https://docs.fullbleed.dev/getting-started/node/) · [Next.js](https://docs.fullbleed.dev/guides/nextjs-pdf/) | [JavaScript package](https://github.com/fullbleed-engine/fullbleed-node) |
-| Browser / React | [Browser SDK](https://docs.fullbleed.dev/guides/browser-pdf/) · [React and TypeScript starter](https://docs.fullbleed.dev/guides/react-pdf/) | [Browser and React examples](https://github.com/fullbleed-engine/fullbleed-node/tree/main/examples) |
+| Browser | [Browser SDK](https://docs.fullbleed.dev/guides/browser-pdf/) · [HTML download button](https://fullbleed-engine.github.io/fullbleed-node/button/) | [Browser examples](https://github.com/fullbleed-engine/fullbleed-node/tree/main/examples) |
+| React | [Edit a ticket](https://fullbleed-engine.github.io/fullbleed-node/react/) · [Print a component](https://docs.fullbleed.dev/guides/react-pdf/#print-an-existing-react-component) · [TypeScript invoice](https://docs.fullbleed.dev/guides/react-pdf/#build-an-invoice-with-document-components) | [Ticket JSX and print CSS](https://github.com/fullbleed-engine/fullbleed-node/tree/v0.14.0/examples/react-print) |
 | C# / .NET | [.NET quickstart](https://docs.fullbleed.dev/getting-started/dotnet/) | [.NET bindings](https://github.com/fullbleed-engine/fullbleed-dotnet) |
 
 Component authoring guides cover [Python](https://docs.fullbleed.dev/guides/python-components/),
