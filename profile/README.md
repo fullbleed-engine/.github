@@ -1,6 +1,6 @@
 # Fullbleed
 
-Generate PDFs from HTML and CSS in **Python, Rust, Node.js, C# or the browser**.
+Generate PDFs from HTML and CSS in **Python, Go, Rust, Node.js, PHP, C# or the browser**.
 [Fullbleed](https://github.com/fullbleed-engine/fullbleed-official) is an MIT-licensed
 Rust engine for print documents. It lays out the page and embeds your fonts.
 
@@ -37,10 +37,12 @@ For Python, [choose HTML or components to build an invoice](https://docs.fullble
 | --- | --- | --- |
 | Command line | [Render the Northstar invoice](https://docs.fullbleed.dev/cli/commands/#render-the-northstar-invoice) | [Engine and Python CLI](https://github.com/fullbleed-engine/fullbleed-official) |
 | Python | [Quickstart](https://docs.fullbleed.dev/getting-started/quickstart/) · [FastAPI, Flask, and Django](https://docs.fullbleed.dev/guides/web-frameworks/) | [Engine and Python package](https://github.com/fullbleed-engine/fullbleed-official) |
+| Go | [Edit the Northstar invoice](https://docs.fullbleed.dev/getting-started/go/#edit-the-northstar-invoice) · [Batch letters](https://docs.fullbleed.dev/getting-started/go/#print-a-batch-of-letters) | [Go package](https://github.com/fullbleed-engine/fullbleed-go) |
 | Rust | [Rust quickstart](https://docs.fullbleed.dev/getting-started/rust/) | [Rust engine](https://github.com/fullbleed-engine/fullbleed-official) |
 | Node.js | [Quickstart](https://docs.fullbleed.dev/getting-started/node/) · [Next.js](https://docs.fullbleed.dev/guides/nextjs-pdf/) | [JavaScript package](https://github.com/fullbleed-engine/fullbleed-node) |
 | Browser | [Browser SDK](https://docs.fullbleed.dev/guides/browser-pdf/) · [HTML download button](https://fullbleed-engine.github.io/fullbleed-node/button/) | [Browser examples](https://github.com/fullbleed-engine/fullbleed-node/tree/main/examples) |
 | React | [Edit a ticket](https://fullbleed-engine.github.io/fullbleed-node/react/) · [Print a component](https://docs.fullbleed.dev/guides/react-pdf/#print-an-existing-react-component) · [TypeScript invoice](https://docs.fullbleed.dev/guides/react-pdf/#build-an-invoice-with-document-components) | [Ticket JSX and print CSS](https://github.com/fullbleed-engine/fullbleed-node/tree/v0.14.0/examples/react-print) |
+| PHP and Laravel | [Edit a repair ticket](https://docs.fullbleed.dev/guides/php-pdf/) · [Queue a Blade view](https://docs.fullbleed.dev/guides/php-pdf/#queue-a-blade-view) | [Composer package](https://github.com/fullbleed-engine/fullbleed-php) |
 | C# / .NET | [.NET quickstart](https://docs.fullbleed.dev/getting-started/dotnet/) | [.NET bindings](https://github.com/fullbleed-engine/fullbleed-dotnet) |
 
 Component authoring guides cover [Python](https://docs.fullbleed.dev/guides/python-components/),
