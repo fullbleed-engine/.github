@@ -15,45 +15,67 @@ project. The receipt editor exports a Python project and a 384- or 576-dot PNG.
 <a href="https://docs.fullbleed.dev/assets/showcase/invoice.pdf"><img src="https://docs.fullbleed.dev/assets/showcase/invoice-1.png" width="48%" alt="Northstar Studio invoice with expressive typography, an itemized table, and a forest-green total panel."></a>
 <a href="https://docs.fullbleed.dev/assets/showcase/report.pdf"><img src="https://docs.fullbleed.dev/assets/showcase/report-1.png" width="48%" alt="Common Ground community report with large typography and an illustrated landscape."></a>
 
-[Edit HTML and CSS in the playground](https://docs.fullbleed.dev/playground/) ·
-[Add a PDF button to a page](https://docs.fullbleed.dev/guides/browser-pdf/#add-a-pdf-download-button-to-an-html-page) ·
-[Browse the docs](https://docs.fullbleed.dev/)
+Open either PDF above or edit its HTML and CSS in your browser.
+
+[Edit the Northstar invoice](https://docs.fullbleed.dev/playground/#invoice) ·
+[Edit the Common Ground report](https://docs.fullbleed.dev/playground/#report) ·
+[Compare HTML and Python components](https://docs.fullbleed.dev/guides/showcase-authoring/)
 
 ## Make an invoice from the terminal
 
-With Node.js 22 or newer, run this in an empty directory.
+[Install Fullbleed Print](https://docs.fullbleed.dev/guides/html-to-pdf-cli/#install-fullbleed-print)
+on Windows, macOS or Linux. In an empty folder, run
+
+```sh
+fullbleed-print demo
+```
+
+Open `fullbleed-demo/invoice.pdf`. Change `Maple` to `Pine` in
+`fullbleed-demo/invoice.html`, save it and print a second copy.
+
+```sh
+fullbleed-print fullbleed-demo/invoice.html revised.pdf --css fullbleed-demo/invoice.css
+```
+
+Look for **Pine & Finch** in `revised.pdf`. The original PDF stays in the demo folder.
+
+<details>
+<summary>Try the same edit with Node.js 22 or newer</summary>
+
+Start in a fresh folder.
 
 ```sh
 npx fullbleed@0.19.0 demo
 ```
 
-Open `fullbleed-demo/invoice.pdf`. To try a change, replace `Maple` with
-`Pine` in `fullbleed-demo/invoice.html` and save it. Run these commands
-from the same terminal.
+Change `Maple` to `Pine` in `fullbleed-demo/invoice.html` and save it. Then run
 
 ```sh
 cd fullbleed-demo
 npx fullbleed@0.19.0 render invoice.html --css invoice.css -o revised.pdf
 ```
 
-In `revised.pdf`, the recipient should now read **Pine & Finch**.
-[Explore the Node.js quickstart](https://docs.fullbleed.dev/getting-started/node/#try-the-invoice)
-or [build an invoice in Python](https://docs.fullbleed.dev/getting-started/quickstart/).
+Open `revised.pdf` in the demo folder.
+[Continue with Node.js](https://docs.fullbleed.dev/getting-started/node/#try-the-invoice).
+
+</details>
 
 ## Start with your stack
 
-[Find a PDF guide](https://docs.fullbleed.dev/guides/) by language, framework or task.
+Browse the [documentation](https://docs.fullbleed.dev/) or [find a PDF guide](https://docs.fullbleed.dev/guides/) by language, framework or task.
 Try [React examples](https://docs.fullbleed.dev/guides/#q=React)
 or [Jupyter notebooks](https://docs.fullbleed.dev/guides/#q=Jupyter).
 
 | Stack | Guides and runnable starters | Source |
 | --- | --- | --- |
-| Command line | [Render the Northstar invoice](https://docs.fullbleed.dev/cli/commands/#render-the-northstar-invoice) | [Engine and Python CLI](https://github.com/fullbleed-engine/fullbleed-official) |
-| Python | [Quickstart](https://docs.fullbleed.dev/getting-started/quickstart/) · [FastAPI, Flask, and Django](https://docs.fullbleed.dev/guides/web-frameworks/) | [Engine and Python package](https://github.com/fullbleed-engine/fullbleed-official) |
+| Command line | [Print HTML](https://docs.fullbleed.dev/guides/html-to-pdf-cli/) · [Markdown, Word and ODT](https://docs.fullbleed.dev/guides/pandoc-pdf/) | [Fullbleed Print](https://github.com/fullbleed-engine/fullbleed-official/tree/master/packages/fullbleed-print) |
+| Docker | [Pipe HTML to PDF](https://docs.fullbleed.dev/guides/docker-html-to-pdf/) · [Print a ride card](https://docs.fullbleed.dev/guides/docker-html-to-pdf/#try-the-included-itinerary) | [Dockerfile](https://github.com/fullbleed-engine/fullbleed-official/blob/master/packages/fullbleed-print/Dockerfile) |
+| GitHub Actions | [Print a README on pull requests](https://github.com/fullbleed-engine/pdf-action/tree/v1.0.0#print-your-readme) | [PDF action](https://github.com/fullbleed-engine/pdf-action) |
+| Python | [Quickstart](https://docs.fullbleed.dev/getting-started/quickstart/) · [CLI](https://docs.fullbleed.dev/cli/commands/#render-the-northstar-invoice) · [FastAPI, Flask, and Django](https://docs.fullbleed.dev/guides/web-frameworks/) | [Engine and Python package](https://github.com/fullbleed-engine/fullbleed-official) |
 | Go | [Edit the Northstar invoice](https://docs.fullbleed.dev/getting-started/go/#edit-the-northstar-invoice) · [Batch letters](https://docs.fullbleed.dev/getting-started/go/#print-a-batch-of-letters) | [Go package](https://github.com/fullbleed-engine/fullbleed-go) |
 | Rust | [Rust quickstart](https://docs.fullbleed.dev/getting-started/rust/) | [Rust engine](https://github.com/fullbleed-engine/fullbleed-official) |
 | Node.js | [Quickstart](https://docs.fullbleed.dev/getting-started/node/) · [Next.js](https://docs.fullbleed.dev/guides/nextjs-pdf/) | [JavaScript package](https://github.com/fullbleed-engine/fullbleed-node) |
-| Browser | [Browser SDK](https://docs.fullbleed.dev/guides/browser-pdf/) · [HTML download button](https://fullbleed-engine.github.io/fullbleed-node/button/) | [Browser examples](https://github.com/fullbleed-engine/fullbleed-node/tree/main/examples) |
+| Browser | [Browser SDK](https://docs.fullbleed.dev/guides/browser-pdf/) · [Add a PDF button](https://docs.fullbleed.dev/guides/browser-pdf/#add-a-pdf-download-button-to-an-html-page) · [Demo](https://fullbleed-engine.github.io/fullbleed-node/button/) | [Browser examples](https://github.com/fullbleed-engine/fullbleed-node/tree/main/examples) |
 | React | [Edit a ticket](https://fullbleed-engine.github.io/fullbleed-node/react/) · [Print a component](https://docs.fullbleed.dev/guides/react-pdf/#print-an-existing-react-component) · [TypeScript invoice](https://docs.fullbleed.dev/guides/react-pdf/#build-an-invoice-with-document-components) | [Ticket JSX and print CSS](https://github.com/fullbleed-engine/fullbleed-node/tree/v0.19.0/examples/react-print) |
 | PHP and Laravel | [Edit a repair ticket](https://docs.fullbleed.dev/guides/php-pdf/) · [Queue a Blade view](https://docs.fullbleed.dev/guides/php-pdf/#queue-a-blade-view) | [Composer package](https://github.com/fullbleed-engine/fullbleed-php) |
 | C# / .NET | [.NET quickstart](https://docs.fullbleed.dev/getting-started/dotnet/) | [.NET bindings](https://github.com/fullbleed-engine/fullbleed-dotnet) |
